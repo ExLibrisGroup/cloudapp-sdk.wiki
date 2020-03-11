@@ -1,5 +1,3 @@
-# Developing the SDK
-
 ## Publishing
 
 * angular-lib
