@@ -40,6 +40,6 @@ cp -r dist/ ~/Sites/repos/alma-csv-user-load/node_modules/@exlibris/exl-cloudapp
 eca build --base-href /jweisman/alma-refine/
 aws s3 sync build/ s3://apps01.ext.exlibrisgroup.com/jweisman/alma-touchnet-cloudapp --region=eu-central-1 --delete --profile almadadmin
 
-aws s3 cp s3://apps01.ext.exlibrisgroup.com/apps.json ~/Downloads/apps.json --region=eu-central-1 --profile almadadmin
-aws s3 cp ~/Downloads/apps.json s3://apps01.ext.exlibrisgroup.com/apps.json --region=eu-central-1 --profile almadadmin
+aws s3 cp s3://apps01.ext.exlibrisgroup.com/apps.json ~/Downloads/apps.json --region=eu-central-1 --profile cloudapps
+aws s3 cp ~/Downloads/apps.json s3://apps01.ext.exlibrisgroup.com/apps.json --region=eu-central-1 --profile cloudapps
 ```
