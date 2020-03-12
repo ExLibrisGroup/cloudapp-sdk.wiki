@@ -29,9 +29,11 @@ npm adduser --registry http://localhost:4873
 ```
 
 ## To develop angular-lib:
+```
 angular-lib
 npm run build
 cp -r dist/ ~/Sites/repos/alma-csv-user-load/node_modules/@exlibris/exl-cloudapp-angular-lib/
+```
 
 ## To manually update S3
 ```
