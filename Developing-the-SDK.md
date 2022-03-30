@@ -14,6 +14,8 @@
   * cd cli # version + dependency version
   * npm publish --access public
 
+*The publish.sh script in the root does all of these actions.*
+
 ## Other commands
 
 ```
